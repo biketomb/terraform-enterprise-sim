@@ -1,0 +1,13 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.backup
+*.log
+*.terraform.lock.hcl
+crash.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
